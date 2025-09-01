@@ -1,0 +1,5 @@
+{
+  "name": "AI HTML Page Generator",
+  "description": "An application that generates a stunning, responsive, and animated HTML page with appropriate images based on a user's prompt, using AI.",
+  "requestFramePermissions": []
+}
